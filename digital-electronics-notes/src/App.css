@@ -1,0 +1,265 @@
+.app-layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  width: 100%;
+}
+
+.main-wrap {
+  display: flex;
+  flex: 1;
+  width: 100%;
+}
+
+.content-area {
+  flex: 1;
+  padding: 2rem;
+  max-width: calc(100vw - 280px);
+  overflow-y: auto;
+}
+
+.section {
+  padding-bottom: 4rem;
+}
+
+.hero-header {
+  text-align: center;
+  margin-bottom: 4rem;
+  padding-top: 2rem;
+}
+
+.hero-header h1 {
+  font-size: 3.5rem;
+  margin-bottom: 1rem;
+}
+
+.subtitle {
+  font-size: 1.25rem;
+  color: var(--text-secondary);
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.card {
+  padding: 2rem;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card h3 {
+  margin-bottom: 1rem;
+  font-size: 1.25rem;
+  border-bottom: 1px solid var(--glass-border);
+  padding-bottom: 0.5rem;
+}
+
+.card ul {
+  list-style: none;
+  padding: 0;
+}
+
+.card li {
+  margin-bottom: 0.75rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.card li::before {
+  content: "→";
+  color: var(--accent-cyan);
+}
+
+/* Laws Grid */
+.laws-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+
+.law-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.law-name {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--accent-purple);
+}
+
+.formula-box {
+  background: rgba(0,0,0,0.2);
+  padding: 1rem;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+/* Gates Grid */
+.gates-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.gate-card {
+  padding: 1.5rem;
+}
+
+.gate-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.badge {
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.badge.Basic { background: rgba(0, 242, 255, 0.1); color: var(--accent-cyan); border: 1px solid var(--accent-cyan); }
+.badge.Universal { background: rgba(188, 19, 254, 0.1); color: var(--accent-purple); border: 1px solid var(--accent-purple); }
+.badge.Special { background: rgba(35, 134, 54, 0.1); color: #3fb950; border: 1px solid #3fb950; }
+
+.gate-content {
+  display: flex;
+  gap: 2rem;
+}
+
+.symbol-area {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0,0,0,0.3);
+  border-radius: 12px;
+  padding: 1rem;
+}
+
+.gate-symbol-placeholder {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  font-family: serif;
+}
+
+.truth-table-area {
+  flex: 1.5;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+th {
+  text-align: left;
+  border-bottom: 2px solid var(--glass-border);
+  padding: 0.5rem;
+  color: var(--text-secondary);
+}
+
+td {
+  padding: 0.5rem;
+  border-bottom: 1px solid var(--glass-border);
+}
+
+@media (max-width: 1024px) {
+  .content-area {
+    max-width: calc(100vw - 80px);
+  }
+  
+  .hero-header h1 {
+    font-size: 2.5rem;
+  }
+  
+  .gates-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.gates-display-list {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+  margin-top: 2rem;
+}
+
+.gate-visual-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.symbol-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.3);
+  border-radius: 16px;
+  padding: 2rem;
+  border: 1px solid var(--glass-border);
+}
+
+.symbol-container {
+  width: 100%;
+  max-width: 200px;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+}
+
+.expression-code {
+  font-size: 1.2rem;
+  color: var(--accent-purple);
+  font-weight: 600;
+}
+
+.table-section h4, .timing-section h4 {
+  margin-bottom: 1rem;
+  font-size: 1rem;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.timing-section {
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--glass-border);
+}
+
+.timing-diagram {
+  padding: 1.5rem;
+  overflow-x: auto;
+  background: rgba(0, 0, 0, 0.4);
+}
+
+.waveform-path {
+  filter: drop-shadow(0 0 5px rgba(0, 242, 255, 0.3));
+}
+
+@media (max-width: 768px) {
+  .gate-visual-grid {
+    grid-template-columns: 1fr;
+  }
+}
